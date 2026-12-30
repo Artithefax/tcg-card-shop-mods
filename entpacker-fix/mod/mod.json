@@ -1,0 +1,10 @@
+{
+  "id": "entpackerfix",
+  "name": "Entpacker-Fix",
+  "version": "0.2.0",
+  "authors": ["Robs"],
+  "description": "Kartenentpacker lassen sich wieder verschieben und aufstellen, während sie Packs öffnen, und bleiben nicht mehr an falscher Ware hängen. Behebt Fehler im Zusammenspiel mit Pack Opener Utilities.",
+  "assembly": "EntpackerFix.dll",
+  "entryPoint": "EntpackerFix.EntpackerFixMod",
+  "loaderVersion": "0.4.0"
+}

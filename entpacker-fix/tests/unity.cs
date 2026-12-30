@@ -1,0 +1,5 @@
+namespace UnityEngine { public struct Vector3{} public struct Quaternion{}
+public class Object { public bool dead; public string name="Item"; static bool N(Object a)=>ReferenceEquals(a,null)||a.dead; public static bool operator==(Object a,Object b)=>ReferenceEquals(a,b)||(N(a)&&N(b)); public static bool operator!=(Object a,Object b)=>!(a==b); public override bool Equals(object o)=>ReferenceEquals(this,o); public override int GetHashCode()=>System.Runtime.CompilerServices.RuntimeHelpers.GetHashCode(this); public static implicit operator bool(Object o)=>o!=null; }
+public class Component:Object{ public Transform transform{get;set;} public GameObject gameObject{get;set;} } public class Transform:Component{ public Transform parent{get;set;} } public class GameObject:Object{ public bool active=true; public void SetActive(bool b){active=b;} }
+public class Mesh:Object{} public class Material:Object{}
+public class Behaviour:Component{} public class MonoBehaviour:Behaviour{ public MonoBehaviour(){ transform=new Transform(); gameObject=new GameObject(); } } }

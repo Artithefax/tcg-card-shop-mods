@@ -1,0 +1,10 @@
+{
+  "id": "tischfix",
+  "name": "Tisch-Fix",
+  "version": "0.1.0",
+  "authors": ["Robs"],
+  "description": "Spieltische im Keller gehen nicht mehr verloren, wenn Basement und Build zusammen laufen. Tischnummern lassen sich wieder vergeben und die Tische bleiben im Spielstand.",
+  "assembly": "TischFix.dll",
+  "entryPoint": "TischFix.TischFixMod",
+  "loaderVersion": "0.4.0"
+}

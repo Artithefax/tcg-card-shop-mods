@@ -1,0 +1,10 @@
+{
+  "id": "bettertcgshop",
+  "name": "Better TCG Shop",
+  "version": "0.16.0",
+  "authors": ["Robs"],
+  "description": "Eine App für den Laden: Einkaufslisten mit einem Klick bestellen, Klemmbrett zum Scannen der Preisschilder, Lager, Preise, Verkaufsstatistik mit Bestsellern und Ladenhütern, auch als Tafel an der Wand, eine zweite Tafel mit dem Regalbestand, und ein Lager Chef, der den Laden öffnet, das Licht einschaltet, Rechnungen bezahlt, Preise anpasst, nachbestellt, Kisten einräumt und umpackt und den Tag beendet, auch für Waren aus anderen Mods.",
+  "assembly": "BetterTcgShop.dll",
+  "entryPoint": "BetterTcgShop.BetterTcgShopMod",
+  "loaderVersion": "0.4.0"
+}

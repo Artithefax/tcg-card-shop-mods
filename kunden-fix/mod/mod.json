@@ -1,0 +1,10 @@
+{
+  "id": "kundenfix",
+  "name": "Kunden-Fix",
+  "version": "0.1.0",
+  "authors": ["Robs"],
+  "description": "Zusätzliche Kundinnen und Kunden entstehen nicht mehr als Kopie von jemandem, der schon verkleidet im Laden steht. Behebt durchstoßende Kleidung bei Nyxpaw und doppelte Kunden.",
+  "assembly": "KundenFix.dll",
+  "entryPoint": "KundenFix.KundenFixMod",
+  "loaderVersion": "0.4.0"
+}
